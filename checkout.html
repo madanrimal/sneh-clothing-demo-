@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout | SNEH</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="logo" href="index.html">SNEH</a>
+        <nav class="nav-links" id="nav-links">
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="shop.html" class="icon-link"><i class="fa-solid fa-magnifying-glass"></i></a>
+          <a href="cart.html" class="icon-link cart-link"><i class="fa-solid fa-bag-shopping"></i><span class="cart-count" id="cart-count">0</span></a>
+          <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container" style="padding: 2rem 0 4rem;">
+      <h1 class="page-title">Checkout</h1>
+      <div class="checkout-grid">
+        <section class="checkout-card" style="padding:1.2rem;">
+          <form id="checkout-form">
+            <div class="form-group">
+              <label>Full Name</label>
+              <input type="text" name="name" required />
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" name="email" required />
+            </div>
+            <div class="form-group">
+              <label>Phone</label>
+              <input type="tel" name="phone" required />
+            </div>
+            <div class="form-group">
+              <label>Delivery Address</label>
+              <textarea name="address" rows="4" required></textarea>
+            </div>
+            <div class="form-group">
+              <label>Payment Method</label>
+              <select name="payment">
+                <option>Cash on Delivery</option>
+                <option>eSewa</option>
+                <option>Khalti</option>
+                <option>IME Pay</option>
+              </select>
+            </div>
+            <button type="button" class="btn btn-dark" onclick="placeOrder()">Place Order</button>
+          </form>
+          <div id="order-success" style="margin-top:1rem;"></div>
+        </section>
+        <aside class="summary-card">
+          <h3>Order Summary</h3>
+          <p>Fast shipping across Nepal.</p>
+          <p>Cash on Delivery and digital payments available.</p>
+          <p>Need help? Contact us on Instagram or WhatsApp.</p>
+        </aside>
+      </div>
+    </main>
+
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

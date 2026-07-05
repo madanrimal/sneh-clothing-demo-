@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SNEH | Premium Fashion for Everyday Confidence</title>
+    <meta
+      name="description"
+      content="SNEH is a modern fashion brand crafting premium yet affordable clothing that blends comfort, style, and confidence."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="logo" href="index.html">SNEH</a>
+        <nav class="nav-links" id="nav-links">
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="shop.html" class="icon-link"><i class="fa-solid fa-magnifying-glass"></i></a>
+          <a href="cart.html" class="icon-link cart-link">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span class="cart-count" id="cart-count">0</span>
+          </a>
+          <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">NEW SEASON • LIMITED DROP</p>
+            <h1>Style that feels premium, effortless, and made for everyday confidence.</h1>
+            <p>
+              Discover fashion that blends comfort, clean design, and a premium finish—crafted for the modern Nepali wardrobe.
+            </p>
+            <div class="hero-actions">
+              <a href="shop.html" class="btn btn-dark">Shop Now</a>
+              <a href="about.html" class="btn btn-outline">Our Story</a>
+            </div>
+            <div class="hero-stats">
+              <div>
+                <strong>1000+</strong>
+                <span>Happy Customers</span>
+              </div>
+              <div>
+                <strong>4.9/5</strong>
+                <span>Rated Reviews</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-card">
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80" alt="Model wearing SNEH fashion" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Featured Collections</p>
+            <h2>Designed for the city, the campus, and every everyday moment.</h2>
+          </div>
+          <div class="categories-grid">
+            <article class="category-card">
+              <h3>Oversized Essentials</h3>
+              <p>Soft layers and elevated basics.</p>
+            </article>
+            <article class="category-card">
+              <h3>Weekend Wear</h3>
+              <p>Relaxed silhouettes with sharp attitude.</p>
+            </article>
+            <article class="category-card">
+              <h3>Premium Layering</h3>
+              <p>Clean textures and timeless structure.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Best Sellers</p>
+            <h2>Our most-loved pieces this season.</h2>
+          </div>
+          <div class="products-grid" id="featured-products"></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container split-section">
+          <div>
+            <p class="eyebrow">Why SNEH</p>
+            <h2>Premium quality without the luxury price tag.</h2>
+            <p>
+              We believe fashion should feel elevated, comfortable, and accessible. Every piece is chosen for the way it moves, fits, and makes you feel.
+            </p>
+            <ul class="feature-list">
+              <li>Affordable luxury styling</li>
+              <li>Fabric-first comfort</li>
+              <li>Fast delivery across Nepal</li>
+              <li>Easy returns and premium packaging</li>
+            </ul>
+          </div>
+          <div class="info-card">
+            <h3>Join the SNEH community</h3>
+            <p>Be first to know about launches, styling drops, and exclusive offers.</p>
+            <a href="contact.html" class="btn btn-dark">Connect With Us</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Customer Love</p>
+            <h2>Trusted by customers who want style they can wear every day.</h2>
+          </div>
+          <div class="testimonials-grid">
+            <article class="testimonial-card">
+              <p>“The fabric feels premium and the styling is exactly what I wanted.”</p>
+              <strong>— Anika, Kathmandu</strong>
+            </article>
+            <article class="testimonial-card">
+              <p>“Fast delivery, beautiful packaging, and the fit is perfect.”</p>
+              <strong>— Ritesh, Pokhara</strong>
+            </article>
+            <article class="testimonial-card">
+              <p>“My favorite brand for everyday outfits and statement basics.”</p>
+              <strong>— Nisha, Butwal</strong>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container newsletter-box">
+          <div>
+            <p class="eyebrow">Stay in the loop</p>
+            <h2>Get early access to new arrivals and styling drops.</h2>
+          </div>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" placeholder="Enter your email" required />
+            <button type="submit" class="btn btn-dark">Join Now</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="logo" href="index.html">SNEH</a>
+          <p>Premium fashion for everyday confidence.</p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <a href="shop.html">Shop</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div>
+          <h3>Follow</h3>
+          <a href="https://www.instagram.com/sneh.np" target="_blank">Instagram</a>
+          <a href="https://wa.me/9779800000000" target="_blank">WhatsApp</a>
+        </div>
+      </div>
+    </footer>
+
+    <a href="#top" class="back-to-top" id="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></a>
+
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        renderFeaturedProducts('featured-products', 4);
+      });
+    </script>
+  </body>
+</html>

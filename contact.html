@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | SNEH</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="logo" href="index.html">SNEH</a>
+        <nav class="nav-links" id="nav-links">
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="shop.html" class="icon-link"><i class="fa-solid fa-magnifying-glass"></i></a>
+          <a href="cart.html" class="icon-link cart-link"><i class="fa-solid fa-bag-shopping"></i><span class="cart-count" id="cart-count">0</span></a>
+          <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container" style="padding: 2rem 0 4rem;">
+      <section class="page-hero">
+        <h1 class="page-title">Contact SNEH</h1>
+        <p class="page-subtitle">Reach out for orders, styling help, or business inquiries.</p>
+      </section>
+      <section class="contact-grid">
+        <article class="contact-card" style="padding: 1.4rem;">
+          <h3>Get in touch</h3>
+          <p><i class="fa-solid fa-phone"></i> +977 9800000000</p>
+          <p><i class="fa-solid fa-envelope"></i> hello@sneh.com</p>
+          <p><i class="fa-brands fa-instagram"></i> Instagram: @sneh.np</p>
+          <p><i class="fa-brands fa-whatsapp"></i> WhatsApp: +977 9800000000</p>
+        </article>
+        <article class="contact-card" style="padding: 1.4rem;">
+          <form>
+            <div class="form-group">
+              <label>Name</label>
+              <input type="text" required />
+            </div>
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" required />
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea rows="4" required></textarea>
+            </div>
+            <button class="btn btn-dark" type="submit">Send Message</button>
+          </form>
+        </article>
+      </section>
+    </main>
+
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

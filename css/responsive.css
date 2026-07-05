@@ -1,0 +1,18 @@
+@media (max-width: 920px) {
+  .hero-grid, .split-section, .product-detail-grid, .checkout-grid, .contact-grid, .about-grid { grid-template-columns: 1fr; }
+  .products-grid { grid-template-columns: repeat(2, 1fr); }
+  .categories-grid, .testimonials-grid { grid-template-columns: 1fr; }
+  .newsletter-box { flex-direction: column; align-items: flex-start; }
+}
+
+@media (max-width: 760px) {
+  .menu-toggle { display: inline-grid; place-items: center; }
+  .nav-links {
+    position: absolute; top: 100%; left: 1rem; right: 1rem; background: var(--surface); border: 1px solid var(--border); border-radius: 1rem; padding: 1rem; display: none; flex-direction: column;
+  }
+  .nav-links.open { display: flex; }
+  .products-grid { grid-template-columns: 1fr; }
+  .hero { padding-top: 2rem; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .shop-toolbar { align-items: flex-start; flex-direction: column; }
+}

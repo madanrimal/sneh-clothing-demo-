@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop | SNEH</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="logo" href="index.html">SNEH</a>
+        <nav class="nav-links" id="nav-links">
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <a href="shop.html" class="icon-link"><i class="fa-solid fa-magnifying-glass"></i></a>
+          <a href="cart.html" class="icon-link cart-link"><i class="fa-solid fa-bag-shopping"></i><span class="cart-count" id="cart-count">0</span></a>
+          <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu"><i class="fa-solid fa-bars"></i></button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="page-hero">
+        <h1 class="page-title">Shop the collection</h1>
+        <p class="page-subtitle">Browse curated pieces built for premium everyday fashion in Nepal.</p>
+      </section>
+
+      <section class="shop-toolbar">
+        <div class="filters">
+          <input type="search" id="search-input" placeholder="Search products" />
+          <select id="category-filter">
+            <option value="">All categories</option>
+            <option value="essentials">Essentials</option>
+            <option value="weekend wear">Weekend Wear</option>
+            <option value="layering">Layering</option>
+            <option value="minimalist">Minimalist</option>
+            <option value="accessories">Accessories</option>
+          </select>
+          <select id="sort-filter">
+            <option value="popular">Sort by popularity</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="products-grid" id="all-products"></section>
+    </main>
+
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const searchInput = document.getElementById('search-input');
+        const categoryFilter = document.getElementById('category-filter');
+        const sortFilter = document.getElementById('sort-filter');
+        const updateProducts = () => renderProducts('all-products', {
+          query: searchInput.value,
+          category: categoryFilter.value,
+          sort: sortFilter.value
+        });
+        searchInput.addEventListener('input', updateProducts);
+        categoryFilter.addEventListener('change', updateProducts);
+        sortFilter.addEventListener('change', updateProducts);
+        updateProducts();
+      });
+    </script>
+  </body>
+</html>
